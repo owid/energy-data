@@ -14,7 +14,7 @@
 > - A new [sources file](https://catalog.ourworldindata.org/energy/owid_energy/owid_energy.sources.csv), with detailed information on each source.
 > - [Full documentation](https://catalog.ourworldindata.org/energy/owid_energy/readme.md) for the updated dataset.
 >
-> You can still access the legacy files below, but we recommend switching to the new files; a [column mapping file](https://catalog.ourworldindata.org/energy/owid_energy/column_mapping.csv) matches the old column names to the new ones to ease the transition.
+> You can still access the legacy files below, but we recommend switching to the new files; a [column mapping file](column_mapping.csv) matches the old column names to the new ones to ease the transition.
 >
 > We are working on a better home for this dataset — stay tuned!
 <!-- ============================ END TEMPORARY TRANSITION BANNER ============================ -->
