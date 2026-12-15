@@ -1,11 +1,12 @@
 # Data on Energy by *Our World in Data*
 
-<!-- ============================== TEMPORARY TRANSITION BANNER ============================== -->
 > [!WARNING]
-> **This dataset is moving to a new home.**
+> **This dataset has moved to a new home: the [energy dataset page](https://ourworldindata.org/datasets/energy/owid-energy) on *Our World in Data*.**
+>
+> This repository is archived, and the files in it are no longer updated.
+> They hold the release of April 27, 2026, with energy measured using the substitution method.
 >
 > The way we measure primary energy has changed to reflect the approach now used by our main data providers, so figures are not directly comparable with previous releases. Read more about this methodology change in [our explainer article](https://ourworldindata.org/primary-energy-measurement-change).
-> The updated dataset, using the new methodology, is already available for download:
 >
 > 🗂️ **Download the new energy dataset: [CSV](https://catalog.ourworldindata.org/energy/owid_energy/owid_energy.csv) | [XLSX](https://catalog.ourworldindata.org/energy/owid_energy/owid_energy.xlsx)**
 >
@@ -15,9 +16,6 @@
 > - [Full documentation](https://catalog.ourworldindata.org/energy/owid_energy/readme.md) for the updated dataset.
 >
 > You can still access the legacy files below, but we recommend switching to the new files; a [column mapping file](column_mapping.csv) matches the old column names to the new ones to ease the transition.
->
-> We are working on a better home for this dataset — stay tuned!
-<!-- ============================ END TEMPORARY TRANSITION BANNER ============================ -->
 
 ---
 
@@ -37,51 +35,53 @@ A [full codebook](https://github.com/owid/energy-data/blob/master/owid-energy-co
 The dataset is built upon a number of datasets and processing steps:
 - Statistical review of world energy (Energy Institute, EI):
   - [Source data](https://www.energyinst.org/statistical-review)
-  - [Ingestion code](https://github.com/owid/etl/blob/master/snapshots/energy_institute/2025-06-27/statistical_review_of_world_energy.py)
-  - [Basic processing code](https://github.com/owid/etl/blob/master/etl/steps/data/meadow/energy_institute/2025-06-27/statistical_review_of_world_energy.py)
-  - [Further processing code](https://github.com/owid/etl/blob/master/etl/steps/data/garden/energy_institute/2025-06-27/statistical_review_of_world_energy.py)
+  - [Ingestion code](https://github.com/owid/etl/blob/b21f72f13fdb4ee8fabd1e8664009f3c35ca3b24/snapshots/energy_institute/2025-06-27/statistical_review_of_world_energy.py)
+  - [Basic processing code](https://github.com/owid/etl/blob/b21f72f13fdb4ee8fabd1e8664009f3c35ca3b24/etl/steps/data/meadow/energy_institute/2025-06-27/statistical_review_of_world_energy.py)
+  - [Further processing code](https://github.com/owid/etl/blob/b21f72f13fdb4ee8fabd1e8664009f3c35ca3b24/etl/steps/data/garden/energy_institute/2025-06-27/statistical_review_of_world_energy.py)
 - International energy data (U.S. Energy Information Administration, EIA):
   - [Source data](https://www.eia.gov/opendata/bulkfiles.php)
-  - [Ingestion code](https://github.com/owid/etl/blob/master/snapshots/eia/2025-07-08/international_energy_data.py)
-  - [Basic processing code](https://github.com/owid/etl/blob/master/etl/steps/data/meadow/eia/2025-07-08/energy_consumption.py)
-  - [Further processing code](https://github.com/owid/etl/blob/master/etl/steps/data/garden/eia/2025-07-08/energy_consumption.py)
+  - [Ingestion code](https://github.com/owid/etl/blob/b21f72f13fdb4ee8fabd1e8664009f3c35ca3b24/snapshots/eia/2025-07-08/international_energy_data.py)
+  - [Basic processing code](https://github.com/owid/etl/blob/b21f72f13fdb4ee8fabd1e8664009f3c35ca3b24/etl/steps/data/meadow/eia/2025-07-08/energy_consumption.py)
+  - [Further processing code](https://github.com/owid/etl/blob/b21f72f13fdb4ee8fabd1e8664009f3c35ca3b24/etl/steps/data/garden/eia/2025-07-08/energy_consumption.py)
 - Energy from fossil fuels (The Shift Dataportal):
   - [Source data](https://www.theshiftdataportal.org/energy)
-  - [Ingestion code](https://github.com/owid/etl/blob/master/snapshots/shift/2023-12-12/energy_production_from_fossil_fuels.py)
-  - [Basic processing code](https://github.com/owid/etl/blob/master/etl/steps/data/meadow/shift/2023-12-12/energy_production_from_fossil_fuels.py)
-  - [Further processing code](https://github.com/owid/etl/blob/master/etl/steps/data/garden/shift/2023-12-12/energy_production_from_fossil_fuels.py)
+  - [Ingestion code](https://github.com/owid/etl/blob/b21f72f13fdb4ee8fabd1e8664009f3c35ca3b24/snapshots/shift/2023-12-12/energy_production_from_fossil_fuels.py)
+  - [Basic processing code](https://github.com/owid/etl/blob/b21f72f13fdb4ee8fabd1e8664009f3c35ca3b24/etl/steps/data/meadow/shift/2023-12-12/energy_production_from_fossil_fuels.py)
+  - [Further processing code](https://github.com/owid/etl/blob/b21f72f13fdb4ee8fabd1e8664009f3c35ca3b24/etl/steps/data/garden/shift/2023-12-12/energy_production_from_fossil_fuels.py)
 - Yearly Electricity Data (Ember):
   - [Source data](https://ember-energy.org/data/yearly-electricity-data/)
-  - [Basic processing code](https://github.com/owid/etl/blob/master/etl/steps/data/meadow/ember/2026-04-24/yearly_electricity.py)
-  - [Further processing code](https://github.com/owid/etl/blob/master/etl/steps/data/garden/ember/2026-04-24/yearly_electricity.py)
+  - [Basic processing code](https://github.com/owid/etl/blob/b21f72f13fdb4ee8fabd1e8664009f3c35ca3b24/etl/steps/data/meadow/ember/2026-04-24/yearly_electricity.py)
+  - [Further processing code](https://github.com/owid/etl/blob/b21f72f13fdb4ee8fabd1e8664009f3c35ca3b24/etl/steps/data/garden/ember/2026-04-24/yearly_electricity.py)
 - Energy mix (Our World in Data based on EI's Statistical review of world energy):
-  - [Processing code](https://github.com/owid/etl/blob/master/etl/steps/data/garden/energy/2025-06-27/energy_mix.py)
+  - [Processing code](https://github.com/owid/etl/blob/b21f72f13fdb4ee8fabd1e8664009f3c35ca3b24/etl/steps/data/garden/energy/2025-06-27/energy_mix.py)
 - Fossil fuel production (Our World in Data based on EI's Statistical review of world energy & The Shift Dataportal's Energy from fossil fuels):
-  - [Processing code](https://github.com/owid/etl/blob/master/etl/steps/data/garden/energy/2025-06-27/fossil_fuel_production.py)
+  - [Processing code](https://github.com/owid/etl/blob/b21f72f13fdb4ee8fabd1e8664009f3c35ca3b24/etl/steps/data/garden/energy/2025-06-27/fossil_fuel_production.py)
 - Primary energy consumption (Our World in Data based on EI's Statistical review of world energy & EIA's International energy data):
-  - [Processing code](https://github.com/owid/etl/blob/master/etl/steps/data/garden/energy/2025-06-27/primary_energy_consumption.py)
+  - [Processing code](https://github.com/owid/etl/blob/b21f72f13fdb4ee8fabd1e8664009f3c35ca3b24/etl/steps/data/garden/energy/2025-06-27/primary_energy_consumption.py)
 - Electricity mix (Our World in Data based on EI's Statistical Review & Ember's Yearly Electricity Data):
-  - [Processing code](https://github.com/owid/etl/blob/master/etl/steps/data/garden/energy/2026-04-24/electricity_mix.py)
+  - [Processing code](https://github.com/owid/etl/blob/b21f72f13fdb4ee8fabd1e8664009f3c35ca3b24/etl/steps/data/garden/energy/2026-04-24/electricity_mix.py)
 - Energy dataset (Our World in Data based on all sources above):
-  - [Processing code](https://github.com/owid/etl/blob/master/etl/steps/data/garden/energy_data/2026-04-24/owid_energy.py)
-  - [Exporting code](https://github.com/owid/etl/blob/master/etl/steps/export/github/energy_data/latest/owid_energy.py)
-  - [Uploading code](https://github.com/owid/etl/blob/master/etl/steps/export/s3/energy_data/latest/owid_energy.py)
+  - [Processing code](https://github.com/owid/etl/blob/b21f72f13fdb4ee8fabd1e8664009f3c35ca3b24/etl/steps/data/garden/energy_data/2026-04-24/owid_energy.py)
+  - [Exporting code](https://github.com/owid/etl/blob/b21f72f13fdb4ee8fabd1e8664009f3c35ca3b24/etl/steps/export/github/energy_data/latest/owid_energy.py)
+  - [Uploading code](https://github.com/owid/etl/blob/b21f72f13fdb4ee8fabd1e8664009f3c35ca3b24/etl/steps/export/s3/energy_data/latest/owid_energy.py)
 
 Additionally, to construct region aggregates and indicators per capita and per GDP, we use the following datasets and processing steps:
 - Regions (Our World in Data).
-  - [Processing code](https://github.com/owid/etl/blob/master/etl/steps/data/garden/regions/2023-01-01/regions.py)
+  - [Processing code](https://github.com/owid/etl/blob/b21f72f13fdb4ee8fabd1e8664009f3c35ca3b24/etl/steps/data/garden/regions/2023-01-01/regions.py)
 - Population (Our World in Data based on [a number of different sources](https://ourworldindata.org/population-sources)).
-  - [Processing code](https://github.com/owid/etl/blob/master/etl/steps/data/garden/demography/2024-07-15/population.py)
+  - [Processing code](https://github.com/owid/etl/blob/b21f72f13fdb4ee8fabd1e8664009f3c35ca3b24/etl/steps/data/garden/demography/2024-07-15/population.py)
 - Income groups (World Bank).
-  - [Processing code](https://github.com/owid/etl/blob/master/etl/steps/data/garden/wb/2025-07-01/income_groups.py)
+  - [Processing code](https://github.com/owid/etl/blob/b21f72f13fdb4ee8fabd1e8664009f3c35ca3b24/etl/steps/data/garden/wb/2025-07-01/income_groups.py)
 - GDP (University of Groningen GGDC's Maddison Project Database, Bolt and van Zanden, 2024).
   - [Source data](https://www.rug.nl/ggdc/historicaldevelopment/maddison/releases/maddison-project-database-2023)
-  - [Ingestion code](https://github.com/owid/etl/blob/master/snapshots/ggdc/2024-04-26/maddison_project_database.py)
-  - [Basic processing code](https://github.com/owid/etl/blob/master/etl/steps/data/meadow/ggdc/2024-04-26/maddison_project_database.py)
-  - [Processing code](https://github.com/owid/etl/blob/master/etl/steps/data/garden/ggdc/2024-04-26/maddison_project_database.py)
+  - [Ingestion code](https://github.com/owid/etl/blob/b21f72f13fdb4ee8fabd1e8664009f3c35ca3b24/snapshots/ggdc/2024-04-26/maddison_project_database.py)
+  - [Basic processing code](https://github.com/owid/etl/blob/b21f72f13fdb4ee8fabd1e8664009f3c35ca3b24/etl/steps/data/meadow/ggdc/2024-04-26/maddison_project_database.py)
+  - [Processing code](https://github.com/owid/etl/blob/b21f72f13fdb4ee8fabd1e8664009f3c35ca3b24/etl/steps/data/garden/ggdc/2024-04-26/maddison_project_database.py)
 
 ## Changelog
 
+- 2026-12-15:
+  - Archived this repository. The dataset is now published on the [energy dataset page](https://ourworldindata.org/datasets/energy/owid-energy) on *Our World in Data*.
 - 2026-04-27:
   - Update Ember's yearly electricity data, after they updated their Global electricity data.
 - 2026-01-26:
