@@ -1,23 +1,24 @@
-# Data on Energy by *Our World in Data*
-
-> [!WARNING]
-> **This dataset has moved to a new home: the [energy dataset page](https://ourworldindata.org/datasets/energy/owid-energy) on *Our World in Data*.**
+> [!CAUTION]
+> ## This repository has been archived and is no longer maintained
 >
-> This repository is archived, and the files in it are no longer updated.
-> They hold the release of April 27, 2026, with energy measured using the substitution method.
+> The data in this repository was last updated on **April 27, 2026**.
 >
-> The way we measure primary energy has changed to reflect the approach now used by our main data providers, so figures are not directly comparable with previous releases. Read more about this methodology change in [our explainer article](https://ourworldindata.org/primary-energy-measurement-change).
+> **Where to get the latest energy data:**
+> - Dataset page: [ourworldindata.org/datasets/energy/owid-energy](https://ourworldindata.org/datasets/energy/owid-energy)
+> - CSV: [catalog.ourworldindata.org/energy/owid_energy/owid_energy.csv](https://catalog.ourworldindata.org/energy/owid_energy/owid_energy.csv)
+> - XLSX: [catalog.ourworldindata.org/energy/owid_energy/owid_energy.xlsx](https://catalog.ourworldindata.org/energy/owid_energy/owid_energy.xlsx)
+> - Codebook: [catalog.ourworldindata.org/energy/owid_energy/owid_energy.codebook.csv](https://catalog.ourworldindata.org/energy/owid_energy/owid_energy.codebook.csv)
+> - Documentation & metadata: [catalog.ourworldindata.org/energy/owid_energy/readme.md](https://catalog.ourworldindata.org/energy/owid_energy/readme.md)
 >
-> 🗂️ **Download the new energy dataset: [CSV](https://catalog.ourworldindata.org/energy/owid_energy/owid_energy.csv) | [XLSX](https://catalog.ourworldindata.org/energy/owid_energy/owid_energy.xlsx)**
+> **What changed in the latest data:**
+> - Energy is now measured as total energy supply, and no longer with the substitution method. So figures are not directly comparable with the files in this repository. [Read more about this change in how we measure primary energy](https://ourworldindata.org/primary-energy-measurement-change).
+> - Column names have changed. A [column mapping file](column_mapping.csv) matches the old column names to the new ones.
 >
-> Also available:
-> - A new [codebook](https://catalog.ourworldindata.org/energy/owid_energy/owid_energy.codebook.csv), with descriptions and sources for each indicator.
-> - A new [sources file](https://catalog.ourworldindata.org/energy/owid_energy/owid_energy.sources.csv), with detailed information on each source.
-> - [Full documentation](https://catalog.ourworldindata.org/energy/owid_energy/readme.md) for the updated dataset.
->
-> You can still access the legacy files below, but we recommend switching to the new files; a [column mapping file](column_mapping.csv) matches the old column names to the new ones to ease the transition.
+> For programmatic access to any OWID dataset, see our [data access documentation](https://docs.owid.io/projects/etl/api/).
 
 ---
+
+# Data on Energy by *Our World in Data*
 
 Our complete energy dataset is a collection of key metrics compiled by [*Our World in Data*](https://ourworldindata.org/energy). The legacy release documented below includes data on energy consumption (primary energy, per capita, and growth rates), energy mix, electricity mix and other relevant metrics. It remains available for download but is no longer updated.
 
